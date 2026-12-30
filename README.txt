@@ -1,4 +1,4 @@
-SHIP ATTACK - DLD Spring 2026, Group 5 (T3)
+SHIP ATTACK 
 Complete game for the Basys 3: 4 IR sensors + arcade buttons in, VGA game out.
 =========================================================================
 
